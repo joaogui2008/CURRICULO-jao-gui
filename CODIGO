@@ -1,0 +1,205 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>João Guilherme L. Feitosa | Desenvolvedor de Sistemas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: #161b22;
+            border-radius: 15px;
+            border: 1px solid #30363d;
+        }
+
+        header h1 {
+            color: #58a6ff;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header h2 {
+            color: #8b949e;
+            font-size: 20px;
+            font-weight: normal;
+        }
+
+        .contact {
+            margin-top: 20px;
+            color: #c9d1d9;
+        }
+
+        .contact p {
+            margin: 5px 0;
+        }
+
+        section {
+            background: #161b22;
+            margin-top: 20px;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #30363d;
+        }
+
+        section h2 {
+            color: #58a6ff;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 8px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        li::before {
+            content: "▹ ";
+            color: #58a6ff;
+            font-weight: bold;
+        }
+
+        .formation {
+            margin-bottom: 20px;
+        }
+
+        .formation h3 {
+            color: #f0f6fc;
+        }
+
+        .formation p {
+            color: #8b949e;
+        }
+
+        .languages {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .language {
+            background: #21262d;
+            padding: 10px 18px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #8b949e;
+        }
+
+        a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>João Guilherme L. Feitosa</h1>
+            <h2>💻 Desenvolvimento de Sistemas</h2>
+
+            <div class="contact">
+                <p>📍 Rua João Mendes Batista, 1665 — Floriano, PI</p>
+                <p>📞 89 99454-6888</p>
+                <p>📧 leitefeitosajoaoguilherme2008@gmail.com</p>
+                <p>🐙 <a href="https://github.com/jgfeitosa7" target="_blank">@jgfeitosa7</a></p>
+            </div>
+        </header>
+
+        <section>
+            <h2>🎯 Objetivo</h2>
+            <p>
+                Busco desenvolver minhas habilidades na área de Desenvolvimento
+                de Sistemas, contribuindo para projetos e adquirindo experiência
+                profissional em tecnologia.
+            </p>
+        </section>
+
+        <section>
+            <h2>🚀 Qualificações</h2>
+
+            <ul>
+                <li>💻 Conhecimento de programação: Python, Java, JavaScript, C#, etc.</li>
+                <li>🗄️ Conhecimento de bancos de dados e SQL</li>
+                <li>🧩 Capacidade de resolver problemas e pensar logicamente</li>
+                <li>🌐 Noções de desenvolvimento web e/ou mobile</li>
+                <li>🔐 Conhecimentos básicos de segurança da informação</li>
+                <li>🔧 Familiaridade com Git e controle de versões</li>
+                <li>🧪 Conhecimento de testes e correção de erros (debugging)</li>
+                <li>🤝 Trabalho em equipe e boa comunicação</li>
+                <li>📚 Capacidade de aprender novas tecnologias</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🎓 Formação Acadêmica</h2>
+
+            <div class="formation">
+                <h3>Graduação em Desenvolvimento de Sistemas</h3>
+                <p>2024 — 2026</p>
+                <p><strong>CETI Fauzer Bucar</strong></p>
+            </div>
+
+            <div class="formation">
+                <h3>Pós-Graduação em Programação</h3>
+                <p>2024 — 2026</p>
+                <p><strong>CETI Fauzer Bucar</strong></p>
+            </div>
+        </section>
+
+        <section>
+            <h2>🌎 Idiomas</h2>
+
+            <div class="languages">
+                <div class="language">🇺🇸 Inglês — Básico</div>
+                <div class="language">🇪🇸 Espanhol — Básico</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 João Guilherme L. Feitosa</p>
+            <p>Desenvolvimento de Sistemas 💻</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+```
